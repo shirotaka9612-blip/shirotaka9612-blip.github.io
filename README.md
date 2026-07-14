@@ -1,0 +1,1 @@
+# shirotaka9612-blip.github.io
